@@ -1,0 +1,14 @@
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\bin\Debug\net9.0-windows\kt_forms2.exe
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\bin\Debug\net9.0-windows\kt_forms2.deps.json
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\bin\Debug\net9.0-windows\kt_forms2.runtimeconfig.json
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\bin\Debug\net9.0-windows\kt_forms2.dll
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\bin\Debug\net9.0-windows\kt_forms2.pdb
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.GeneratedMSBuildEditorConfig.editorconfig
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.AssemblyInfoInputs.cache
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.AssemblyInfo.cs
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.csproj.CoreCompileInputs.cache
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.dll
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\refint\kt_forms2.dll
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.pdb
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\kt_forms2.genruntimeconfig.cache
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\kt_forms2\obj\Debug\net9.0-windows\ref\kt_forms2.dll
